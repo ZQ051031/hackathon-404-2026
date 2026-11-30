@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · Page not found · The Lost &amp; Found Department</title>
+  <meta name="description" content="This page doesn't exist. The Lost & Found Department has logged your missing URL, guessed what you meant, and can take you home.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#4b2e1a">
+  <!-- 404.html can be served at any depth, so every URL here is absolute to the site root. -->
+  <link rel="icon" href="/hackathon-404-2026/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/hackathon-404-2026/assets/css/style.css">
+  <script src="/hackathon-404-2026/assets/js/site.js" defer></script>
+  <script src="/hackathon-404-2026/assets/js/lostfound.js" defer></script>
+</head>
+<body class="page-404">
+  <a class="skip-link" href="#what-happened">Skip to what happened</a>
+
+  <header class="signboard">
+    <div class="signboard__inner">
+      <a class="brand" href="/hackathon-404-2026/">
+        <span class="brand__plaque" aria-hidden="true">L&amp;F</span>
+        <span>The Lost &amp; Found Department<small>Lost URLs · Est. 404</small></span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="/hackathon-404-2026/">Front desk</a></li>
+          <li><a href="/hackathon-404-2026/catalogue.html">Catalogue</a></li>
+          <li><a href="/hackathon-404-2026/hours.html">Hours</a></li>
+          <li><a href="/hackathon-404-2026/about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span data-sound-label>Sound off</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="grid grid--desk">
+      <section aria-labelledby="what-happened-title" class="stack">
+        <div id="what-happened" tabindex="-1">
+          <p class="eyebrow">Error 404 · Page not found</p>
+          <h1 id="what-happened-title">We can't find that page — but we've logged it as lost property.</h1>
+          <p class="lede" id="explain">The page you asked for isn't here. The link may be broken, the page may have moved, or the address may have a small typo. Nothing is wrong with your device, and it isn't your fault.</p>
+          <p class="lede" id="explain-detail" hidden></p>
+
+          <div class="actions" role="group" aria-label="Ways out">
+            <a class="btn btn--primary" href="/hackathon-404-2026/" id="go-home">Take me home <kbd aria-hidden="true">H</kbd></a>
+            <a class="btn" href="/hackathon-404-2026/" data-go-back>Go back <kbd aria-hidden="true">B</kbd></a>
+            <a class="btn" href="#search-title" id="jump-search">Search the site <kbd aria-hidden="true">/</kbd></a>
+          </div>
+        </div>
+
+        <section class="panel" aria-labelledby="guess-title">
+          <h2 id="guess-title">Is this what you were looking for?</h2>
+          <p class="hint" id="guess-intro">Our clerk compared your lost address with every page we actually have.</p>
+          <ol class="suggestions" id="suggestions">
+            <li class="suggestion suggestion--best">
+              <div><a href="/hackathon-404-2026/">Front Desk (home)</a><div class="suggestion__path">/hackathon-404-2026/</div></div>
+            </li>
+            <li class="suggestion">
+              <div><a href="/hackathon-404-2026/catalogue.html">The Catalogue</a><div class="suggestion__path">every page we have</div></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="panel" aria-labelledby="search-title">
+          <h2 id="search-title">Search the shelves</h2>
+          <form class="search" role="search" data-search data-results="search-results" action="/hackathon-404-2026/catalogue.html" method="get">
+            <label class="visually-hidden" for="q">Search this site</label>
+            <input type="search" id="q" name="q" autocomplete="off" spellcheck="false" placeholder="e.g. hours, about, contact">
+            <button class="btn btn--primary" type="submit">Search</button>
+          </form>
+          <p class="hint" id="search-status" role="status" aria-live="polite"></p>
+          <ul class="search-results" id="search-results" data-status="search-status"></ul>
+        </section>
+      </section>
+
+      <aside class="stack" aria-label="Your claim ticket and the lost property office">
+        <section aria-labelledby="ticket-title">
+          <h2 id="ticket-title" class="visually-hidden">Your claim ticket</h2>
+          <div class="ticket" id="ticket">
+            <div class="ticket__head">
+              <span>LOST PROPERTY · CLAIM TICKET</span>
+              <span class="ticket__no" id="ticket-no">No. 404-00000</span>
+            </div>
+            <dl>
+              <dt>Item</dt><dd class="ticket__item" id="ticket-item">a web address</dd>
+              <dt>Found</dt><dd id="ticket-found">just now, at the front desk</dd>
+              <dt>Shelf</dt><dd id="ticket-shelf">Aisle 4, Bin 04</dd>
+              <dt>Condition</dt><dd id="ticket-condition">URL-shaped. In good condition, apart from not existing.</dd>
+              <dt>Arrived via</dt><dd id="ticket-via">unknown</dd>
+            </dl>
+            <span class="stamp" id="stamp" aria-hidden="true">Unclaimed</span>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="clerk-title">
+          <h2 id="clerk-title" class="visually-hidden">The clerk</h2>
+          <div class="clerk">
+            <button type="button" class="bell-btn" id="bell" aria-describedby="clerk-line">
+              <span class="visually-hidden">Ring the service bell</span>
+              <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                <rect x="6" y="48" width="52" height="8" rx="3" fill="#4b2e1a"/>
+                <path d="M10 48a22 22 0 0 1 44 0z" fill="#d9a441" stroke="#7a4f0c" stroke-width="2"/>
+                <rect x="29" y="18" width="6" height="8" rx="2" fill="#7a4f0c"/>
+                <path d="M18 40a14 14 0 0 1 8-12" fill="none" stroke="#fff3cf" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="clerk__bubble" aria-live="polite">
+              <p class="clerk__name">M. PENNYWHISTLE · SENIOR FINDER</p>
+              <p id="clerk-line">Good day. Somebody handed in your URL. Ring the bell if you need me.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="shelf-title">
+          <h2 id="shelf-title">The unclaimed shelf</h2>
+          <p class="hint">Other things people lost on the way here. Inspect them — one of them opens something.</p>
+          <div class="shelf" id="shelf" role="group" aria-label="Unclaimed items">
+            <noscript><p style="color:#fbeed2;margin:0 0 1rem">The shelf needs JavaScript. Everything else on this page works without it.</p></noscript>
+          </div>
+          <p class="shelf-tag" id="shelf-tag" role="status" aria-live="polite">Pick up an item to read its tag.</p>
+
+          <div class="drawer" id="drawer">
+            <div class="drawer__front">
+              <span class="drawer__label">DRAWER 404 · <span id="drawer-state">LOCKED</span></span>
+              <button class="btn" type="button" id="drawer-btn" aria-disabled="true" aria-controls="drawer-inside" aria-expanded="false">Open the drawer</button>
+            </div>
+            <div class="drawer__inside" id="drawer-inside" hidden>
+              <div class="certificate" id="certificate" tabindex="-1">
+                <p class="eyebrow">The Lost &amp; Found Department hereby issues a</p>
+                <h3>Certificate of Being Found</h3>
+                <p>This certifies that the bearer of ticket <strong id="cert-no">No. 404-00000</strong>, last seen at <code id="cert-item">/</code>, was briefly lost and has now been <em>found</em>.</p>
+                <p>Secret claim code: <code id="cert-code">FOUND-0000</code></p>
+                <p class="hint">Signed, M. Pennywhistle, Senior Finder. Valid forever, redeemable for nothing, which is our most popular item.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <p class="kbd-help">Keyboard: <kbd>H</kbd> home · <kbd>B</kbd> back · <kbd>/</kbd> search · type <kbd>4</kbd><kbd>0</kbd><kbd>4</kbd> for a hint.</p>
+  </main>
+
+  <footer class="footer">
+    <p>The Lost &amp; Found Department returns real HTTP 404 status codes, collects no data, sets no cookies (except the biscuit on the shelf), and plays sound only if you switch it on. <a href="/hackathon-404-2026/hours.html">Report a broken link</a>.</p>
+  </footer>
+</body>
+</html>

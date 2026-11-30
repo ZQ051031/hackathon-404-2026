@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Lost & Found Department · Front Desk</title>
+  <meta name="description" content="A lost-property office for lost URLs. Mistype an address on this site and the department will log it, guess what you meant, and walk you home.">
+  <meta name="theme-color" content="#4b2e1a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="signboard">
+    <div class="signboard__inner">
+      <a class="brand" href="./">
+        <span class="brand__plaque" aria-hidden="true">L&amp;F</span>
+        <span>The Lost &amp; Found Department<small>Lost URLs · Est. 404</small></span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="./" aria-current="page">Front desk</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="hours.html">Hours</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span data-sound-label>Sound off</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="grid grid--desk">
+      <section class="stack" aria-labelledby="welcome">
+        <div>
+          <p class="eyebrow">Front desk · open 24 hours</p>
+          <h1 id="welcome">Welcome to the Lost &amp; Found Department.</h1>
+          <p class="lede">We are a lost-property office for web addresses. When a link breaks or a URL gets mistyped, it ends up here. We give it a claim ticket, look at it closely, guess where it was trying to go, and send you there.</p>
+        </div>
+
+        <section class="panel" aria-labelledby="try">
+          <h2 id="try">Lose something on purpose</h2>
+          <p>The real exhibit is our 404 page. Pick a broken address below (or type your own after the site address) and see what the clerk makes of it. Every one of these returns a genuine HTTP&nbsp;404.</p>
+          <ul class="demo-links">
+            <li><a href="abuot">/abuot</a></li>
+            <li><a href="catalouge">/catalouge</a></li>
+            <li><a href="contact-us.php">/contact-us.php</a></li>
+            <li><a href="OPENING-HOURS">/OPENING-HOURS</a></li>
+            <li><a href="this-does-not-exist">/this-does-not-exist</a></li>
+            <li><a href="blog/2007/my-first-post?ref=old">/blog/2007/my-first-post?ref=old</a></li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="search-title">
+          <h2 id="search-title">Or search for something real</h2>
+          <form class="search" role="search" data-search data-results="search-results" action="catalogue.html" method="get">
+            <label class="visually-hidden" for="q">Search this site</label>
+            <input type="search" id="q" name="q" autocomplete="off" placeholder="e.g. hours, about, contact">
+            <button class="btn btn--primary" type="submit">Search</button>
+          </form>
+          <p class="hint" id="search-status" role="status" aria-live="polite"></p>
+          <ul class="search-results" id="search-results" data-status="search-status"></ul>
+        </section>
+      </section>
+
+      <aside class="stack" aria-label="Notices">
+        <div class="ticket" aria-label="Notice board">
+          <div class="ticket__head"><span>NOTICE BOARD</span><span class="ticket__no">No. 000-00001</span></div>
+          <dl>
+            <dt>Open</dt><dd>Always. The clerk does not sleep.</dd>
+            <dt>Accepts</dt><dd>Typos, dead links, old bookmarks, URLs with a full stop on the end.</dd>
+            <dt>Does not accept</dt><dd>Your data. We don't collect any.</dd>
+            <dt>Status code</dt><dd>404, the honest one.</dd>
+          </dl>
+          <span class="stamp" aria-hidden="true">Open</span>
+        </div>
+        <section class="panel" aria-labelledby="how">
+          <h2 id="how">How the desk works</h2>
+          <ol>
+            <li>Your lost address is written on a claim ticket, with a description of its condition.</li>
+            <li>The clerk compares it to every page we have and offers the closest match.</li>
+            <li>Home, back and search are always one key away: <kbd>H</kbd>, <kbd>B</kbd>, <kbd>/</kbd>.</li>
+            <li>There is a key hidden on the unclaimed shelf. It opens Drawer 404.</li>
+          </ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>The Lost &amp; Found Department · a 404 page for the 404 Hackathon. No cookies, no trackers, no pop-ups. Built with Devin AI under the direction of ZQ051031 (<a href="about.html#ai-disclosure">AI disclosure</a>). Source on <a href="https://github.com/ZQ051031/hackathon-404-2026">GitHub</a>.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · The Lost & Found Department</title>
+  <meta name="description" content="The story of the Lost & Found Department, a 404 page for lost URLs, and how it was made.">
+  <meta name="theme-color" content="#4b2e1a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="signboard">
+    <div class="signboard__inner">
+      <a class="brand" href="./">
+        <span class="brand__plaque" aria-hidden="true">L&amp;F</span>
+        <span>The Lost &amp; Found Department<small>Lost URLs · Est. 404</small></span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="./">Front desk</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="hours.html">Hours</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span data-sound-label>Sound off</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="eyebrow">About the department</p>
+    <h1>Every lost URL deserves a claim ticket.</h1>
+    <div class="stack" style="max-width:70ch">
+      <p class="lede">Most 404 pages shrug at you. A real lost-property office does the opposite: it writes down what you lost, looks at it carefully, and helps you get it back. So that is what this one does.</p>
+
+      <section class="panel" aria-labelledby="story">
+        <h2 id="story">The story</h2>
+        <p>Somewhere behind every website is a dusty back room where mistyped addresses pile up. M. Pennywhistle, Senior Finder, has worked the counter since 1999. When your URL is handed in, it gets a ticket number, a shelf location and an honest description of its condition (&ldquo;has a full stop stuck to the end&rdquo;, &ldquo;smells faintly of a server from 2009&rdquo;). Then Pennywhistle compares it against every real page and offers you the closest match.</p>
+        <p>While you're there, you can ring the bell, inspect the unclaimed shelf, and, if you find the right thing, open Drawer 404.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="craft">
+        <h2 id="craft">How it's built</h2>
+        <ul>
+          <li>Plain HTML, CSS and JavaScript. No framework, no build step, no web fonts, no images except one small SVG icon.</li>
+          <li>Hosted on GitHub Pages, which serves <code>404.html</code> with a real <code>HTTP 404</code> status for any missing address.</li>
+          <li>Typo-matching uses an edit distance that counts swapped letters as one mistake, so <code>/abuot</code> finds <code>/about</code>.</li>
+          <li>Sound is generated live with the Web Audio API, is off until you switch it on, and has a visible mute button.</li>
+          <li>Works with a keyboard and a screen reader, respects &ldquo;reduce motion&rdquo;, and keeps text contrast readable.</li>
+          <li>No cookies, no analytics, no storage, no network requests beyond the page itself.</li>
+        </ul>
+      </section>
+
+      <section class="panel" aria-labelledby="ai-disclosure-title" id="ai-disclosure">
+        <h2 id="ai-disclosure-title">AI disclosure</h2>
+        <p>This project was built by <strong>Devin AI</strong>, an AI coding agent made by Cognition, working under the direction of the builder (GitHub <a href="https://github.com/ZQ051031">ZQ051031</a>). The builder chose the concept, set the requirements and reviewed the result. Devin wrote the HTML, CSS, JavaScript, copy and documentation, and tested the HTTP status and console output. Full details are in the project README.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>The Lost &amp; Found Department · a 404 page for the 404 Hackathon. No cookies, no trackers, no pop-ups. Built with Devin AI under the direction of ZQ051031 (<a href="about.html#ai-disclosure">AI disclosure</a>). Source on <a href="https://github.com/ZQ051031/hackathon-404-2026">GitHub</a>.</p>
+  </footer>
+</body>
+</html>

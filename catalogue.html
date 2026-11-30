@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Catalogue · The Lost & Found Department</title>
+  <meta name="description" content="Every page the Lost & Found Department actually has, with a search box.">
+  <meta name="theme-color" content="#4b2e1a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="signboard">
+    <div class="signboard__inner">
+      <a class="brand" href="./">
+        <span class="brand__plaque" aria-hidden="true">L&amp;F</span>
+        <span>The Lost &amp; Found Department<small>Lost URLs · Est. 404</small></span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="./">Front desk</a></li>
+          <li><a href="catalogue.html" aria-current="page">Catalogue</a></li>
+          <li><a href="hours.html">Hours</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span data-sound-label>Sound off</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="eyebrow">Catalogue · everything we actually have</p>
+    <h1>The Catalogue</h1>
+    <p class="lede">If it isn't listed here, it's lost. That's a short list on purpose: fewer pages, fewer places to get lost.</p>
+
+    <section class="panel" aria-labelledby="search-title">
+      <h2 id="search-title">Search the catalogue</h2>
+      <form class="search" role="search" data-search data-results="search-results" action="catalogue.html" method="get">
+        <label class="visually-hidden" for="q">Search this site</label>
+        <input type="search" id="q" name="q" autocomplete="off" placeholder="e.g. hours, about, contact">
+        <button class="btn btn--primary" type="submit">Search</button>
+      </form>
+      <p class="hint" id="search-status" role="status" aria-live="polite"></p>
+      <ul class="search-results" id="search-results" data-status="search-status"></ul>
+    </section>
+
+    <h2 style="margin-top:2rem">All pages</h2>
+    <ul class="catalogue-list">
+      <li><a href="./">Front Desk (home)</a><p>The start of the department. Notices, demo links and how the desk works.</p></li>
+      <li><a href="about.html">About the Department</a><p>The story, how it was built, and the AI disclosure.</p></li>
+      <li><a href="hours.html">Opening Hours &amp; Contact</a><p>When the counter is staffed, and how to report a broken link.</p></li>
+      <li><a href="this-page-is-lost">The 404 desk</a><p>Not technically a page. Visit any address that doesn't exist and you'll end up here.</p></li>
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <p>The Lost &amp; Found Department · a 404 page for the 404 Hackathon. No cookies, no trackers, no pop-ups. Built with Devin AI under the direction of ZQ051031 (<a href="about.html#ai-disclosure">AI disclosure</a>). Source on <a href="https://github.com/ZQ051031/hackathon-404-2026">GitHub</a>.</p>
+  </footer>
+</body>
+</html>
