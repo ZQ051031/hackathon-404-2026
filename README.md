@@ -25,7 +25,7 @@ When an address on the site doesn't exist, the visitor's URL is handed in at the
 | Missing route returns real HTTP 404 | GitHub Pages serves `404.html` with status 404 for any missing path. Checked with `curl` (see below). |
 | Home, back, search + human explanation | Three buttons at the top of the page, shortcuts, a pre-filled search, and a plain-language explanation tailored to the referrer. |
 | Public URL + repo + README | GitHub Pages from `main` (root), this README. |
-| Accessibility & performance | Semantic landmarks, skip link, labelled controls, `aria-live` updates, visible focus rings, keyboard-only playable, `prefers-reduced-motion` honoured (no stamp/bell/confetti animation, no delayed navigation), forced-colours support, readable contrast, responsive down to 320 px. No frameworks, no web fonts, no images except one SVG icon: about 45 KB uncompressed in total. |
+| Accessibility & performance | Semantic landmarks, skip link, labelled controls, `aria-live` updates, visible focus rings, keyboard-only playable, `prefers-reduced-motion` honoured (no stamp/bell/confetti animation, no delayed navigation), forced-colours support, readable contrast, responsive down to 320 px. No frameworks, no web fonts, no images except one SVG icon: under 70 KB uncompressed in total (no external requests). |
 | Kind | No cookies, no analytics, no storage, no third-party requests, no pop-ups. Sound only plays after you switch it on. |
 
 ## Run it locally
